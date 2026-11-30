@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Semana del 23 al 29 de noviembre de 2026 · Anfaia Weekly AI</title>
+  <link rel="icon" href="https://anfaia.org/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <style>
+    :root {
+      --blue-50:#eff6ff; --blue-100:#dbeafe; --blue-500:#3b82f6; --blue-600:#2563eb;
+      --blue-700:#1d4ed8; --blue-900:#1e3a8a; --indigo-600:#4f46e5;
+      --slate-900:#0f172a; --gray-700:#374151; --gray-500:#6b7280; --gray-200:#e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; background:var(--blue-50); color:var(--slate-900);
+      font-family:'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      line-height:1.6; -webkit-font-smoothing:antialiased;
+    }
+    a { color:var(--blue-700); }
+    .wrap { position:relative; z-index:1; max-width:820px; margin:0 auto; padding:0 20px 64px; }
+    header.hero {
+      position:relative;
+      background:linear-gradient(135deg, var(--blue-700) 0%, var(--indigo-600) 100%);
+      color:#fff; padding:40px 20px 48px; text-align:center;
+    }
+    .hero .backlink {
+      position:absolute; left:16px; top:16px; background:rgba(255,255,255,.15); color:#fff;
+      text-decoration:none; font-size:.85rem; font-weight:600; padding:6px 12px;
+      border-radius:999px;
+    }
+    .hero .backlink:hover { background:rgba(255,255,255,.28); }
+    .hero .brand { display:flex; justify-content:center; margin-bottom:12px; }
+    .hero .logo { height:72px; background:#fff; border-radius:14px; padding:10px 16px; }
+    .hero .tagline { opacity:.85; font-size:.9rem; font-weight:500; margin-bottom:6px; }
+    .hero h1 { font-size:2rem; font-weight:800; margin:8px 0 6px; letter-spacing:-.02em; }
+    .hero .sub { opacity:.9; font-weight:500; }
+    .intro {
+      background:#fff; border:1px solid var(--gray-200); border-radius:16px;
+      padding:18px 22px; margin:-28px auto 28px; box-shadow:0 10px 30px rgba(30,58,138,.10);
+      color:var(--gray-700); font-weight:500;
+    }
+    .podcast {
+      background:linear-gradient(135deg, var(--blue-700) 0%, var(--indigo-600) 100%);
+      color:#fff; border-radius:16px; padding:18px 22px; margin:0 auto 28px;
+      box-shadow:0 10px 30px rgba(30,58,138,.16);
+    }
+    .podcast h2 { margin:0 0 10px; font-size:1.05rem; font-weight:700; }
+    .podcast audio { width:100%; }
+    .card {
+      background:#fff; border:1px solid var(--gray-200); border-left:5px solid var(--accent);
+      border-radius:16px; padding:24px 26px; margin:0 0 22px;
+      box-shadow:0 6px 20px rgba(15,23,42,.06);
+    }
+    .card-head { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+    .badge {
+      background:var(--accent); color:#fff; font-size:.72rem; font-weight:700;
+      text-transform:uppercase; letter-spacing:.04em; padding:3px 10px; border-radius:999px;
+    }
+    .rank { color:var(--gray-500); font-size:.78rem; font-weight:600; }
+    .card-title {
+      font-size:1.3rem; font-weight:700; line-height:1.3; margin:6px 0 16px; letter-spacing:-.01em;
+    }
+    .card-title a { color:var(--slate-900); text-decoration:none; }
+    .card-title a:hover { color:var(--blue-700); }
+    .card-title .num { color:var(--accent); }
+    .section { margin:14px 0; }
+    .section h3 { font-size:.95rem; font-weight:700; margin:0 0 4px; color:var(--blue-900); }
+    .section p { margin:0; color:var(--gray-700); }
+    .section.question {
+      background:var(--blue-50); border-radius:12px; padding:14px 16px; margin-top:18px;
+    }
+    .section.question h3 { color:var(--blue-700); }
+    .card-foot {
+      margin-top:16px; padding-top:14px; border-top:1px solid var(--gray-200); font-size:.85rem;
+    }
+    .source { color:var(--blue-700); font-weight:600; text-decoration:none; }
+    .editions { display:flex; flex-direction:column; gap:12px; margin-top:24px; }
+    .edition {
+      display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--gray-200);
+      border-left:5px solid var(--blue-600); border-radius:14px; padding:16px 20px;
+      text-decoration:none; color:var(--slate-900); box-shadow:0 6px 20px rgba(15,23,42,.06);
+    }
+    .edition:hover { border-left-color:var(--indigo-600); }
+    .edition-week { font-weight:700; flex:1; }
+    .edition-meta { color:var(--gray-500); font-size:.85rem; }
+    .edition-go { color:var(--blue-700); font-weight:700; }
+    .empty { text-align:center; color:var(--gray-500); margin-top:32px; }
+    footer { text-align:center; color:var(--gray-500); font-size:.82rem; padding:8px 20px; }
+    footer .org { font-weight:600; color:var(--gray-700); }
+    footer a { color:var(--blue-700); text-decoration:none; }
+    @media (max-width:520px) { .hero h1 { font-size:1.6rem; } .card { padding:20px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <a class="backlink" href="../index.html">← Índice</a>
+    <div class="brand">
+      <img class="logo" src="https://anfaia.org/ANFAIA_logo_web.png" alt="Anfaia">
+    </div>
+    <div class="tagline">Driving Progress with Artificial Intelligence</div>
+    <h1>Boletín de Anfaia sobre noticias de IA</h1>
+    <div class="sub">Semana del 23 al 29 de noviembre de 2026</div>
+  </header>
+  <div class="wrap">
+    <div class="intro">Esta semana en &#x27;Anfaia Weekly AI&#x27;, nos encontramos con un enfoque notable en la aplicación de la inteligencia artificial en diversas disciplinas, desde el diseño de proteínas hasta la investigación matemática. Las innovaciones en herramientas de automatización y seguridad, como Shirudo y sqlite3_rsync, reflejan una tendencia hacia la mejora de la eficiencia y la protección en entornos tecnológicos. Además, la implementación de agentes en iFood destaca la importancia de la delegación de tareas en el desarrollo de software. Estos avances no solo impulsan la capacidad técnica de la comunidad, sino que también subrayan la necesidad de abordar los desafíos éticos y de seguridad que surgen con la creciente integración de la IA en nuestras vidas.</div>
+    
+    <article class="card" style="--accent: #2563eb">
+      <div class="card-head">
+        <span class="badge">AI</span>
+        <span class="rank">relevancia 90/100</span>
+      </div>
+      <h2 class="card-title"><span class="num">1.</span> <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" target="_blank" rel="noopener">GPT-6 revoluciona el diseño de proteínas con IA</a></h2>
+      <div class="section"><h3>🔍 Qué ha pasado</h3><p>OpenAI ha presentado los modelos GPT-6, que demuestran la capacidad de diseñar nuevas estructuras y secuencias de proteínas utilizando solo razonamiento y programación, sin depender de modelos biológicos especializados. En pruebas de laboratorio, las proteínas diseñadas mostraron evidencia de unión a sus objetivos, superando en muchos casos a modelos específicos en tareas de diseño de proteínas.</p></div><div class="section"><h3>💡 Por qué importa</h3><p>La capacidad de GPT-6 para realizar tareas de diseño de proteínas sin la necesidad de modelos especializados representa un avance significativo en biología computacional. Esto podría democratizar el acceso a herramientas de diseño de proteínas, permitiendo a más investigadores y desarrolladores explorar nuevas aplicaciones en biotecnología y medicina.</p></div><div class="section"><h3>🛠️ Cómo podríamos usarlo</h3><p>Los modelos GPT-6 pueden ser utilizados para diseñar proteínas que bloqueen señales en terapias contra el cáncer, o para crear enzimas que capturen dióxido de carbono. Además, su flexibilidad permite adaptar el diseño de proteínas para diversas aplicaciones, como la creación de anticuerpos más eficaces o la optimización de proteínas para la industria farmacéutica.</p></div><div class="section"><h3>⚠️ Limitaciones o dudas</h3><p>A pesar de sus capacidades, los modelos aún enfrentan desafíos en la predicción de estructuras proteicas completas, lo que podría limitar su aplicabilidad en algunos contextos. Además, la necesidad de modelos especializados para la validación y selección de secuencias sugiere que la integración de ambos enfoques seguirá siendo crucial en el futuro cercano.</p></div>
+      <div class="section question">
+        <h3>💬 Pregunta para la comunidad</h3>
+        <p>¿En qué medida crees que la capacidad de GPT-6 para diseñar proteínas sin modelos biológicos especializados podría reemplazar o complementar los enfoques tradicionales en biología computacional, y qué implicaciones tendría esto para la investigación y la industria?</p>
+      </div>
+      <div class="card-foot"><a class="source" href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" target="_blank" rel="noopener">🔗 OpenAI Blog</a></div>
+    </article>
+    <article class="card" style="--accent: #6366f1">
+      <div class="card-head">
+        <span class="badge">Agents</span>
+        <span class="rank">relevancia 85/100</span>
+      </div>
+      <h2 class="card-title"><span class="num">2.</span> <a href="https://openai.com/business/customer-stories/ifood" target="_blank" rel="noopener">iFood optimiza su desarrollo con agentes de código en 15,000 repositorios</a></h2>
+      <div class="section"><h3>🔍 Qué ha pasado</h3><p>iFood ha implementado una plataforma de agentes remotos que permite ejecutar tareas de codificación a gran escala en más de 15,000 repositorios. Esta solución ha mejorado la eficiencia en la gestión de vulnerabilidades y ha facilitado la delegación de tareas a través de una API.</p></div><div class="section"><h3>💡 Por qué importa</h3><p>La capacidad de escalar tareas de codificación en múltiples repositorios es un desafío crítico en el desarrollo de software. La plataforma de iFood permite a los equipos enfocarse en problemas de negocio, mientras que la infraestructura de ejecución maneja las tareas técnicas, lo que optimiza el flujo de trabajo y reduce el tiempo de supervisión.</p></div><div class="section"><h3>🛠️ Cómo podríamos usarlo</h3><p>Esta tecnología podría ser utilizada en cualquier organización que maneje múltiples repositorios de código, permitiendo automatizar tareas como análisis de seguridad, validación de código y corrección de dependencias vulnerables, aumentando así la productividad de los desarrolladores.</p></div><div class="section"><h3>⚠️ Limitaciones o dudas</h3><p>A pesar de sus ventajas, la dependencia de una infraestructura de ejecución centralizada puede presentar riesgos, como la posibilidad de cuellos de botella si la demanda de tareas aumenta. Además, el costo por ejecución, aunque bajo, debe ser considerado en el diseño arquitectónico a gran escala.</p></div>
+      <div class="section question">
+        <h3>💬 Pregunta para la comunidad</h3>
+        <p>¿Qué riesgos y beneficios ven en el uso de una infraestructura de ejecución centralizada para la gestión de tareas de codificación en múltiples repositorios, y cómo podría esto afectar la autonomía de los equipos de desarrollo?</p>
+      </div>
+      <div class="card-foot"><a class="source" href="https://openai.com/business/customer-stories/ifood" target="_blank" rel="noopener">🔗 OpenAI Blog</a></div>
+    </article>
+    <article class="card" style="--accent: #16a34a">
+      <div class="card-head">
+        <span class="badge">Open Source</span>
+        <span class="rank">relevancia 85/100</span>
+      </div>
+      <h2 class="card-title"><span class="num">3.</span> <a href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener">OpenAI y Cisco lanzan Shirudo: un escudo para sistemas Linux en tiempo real</a></h2>
+      <div class="section"><h3>🔍 Qué ha pasado</h3><p>OpenAI y Cisco han presentado Shirudo, un runtime de código abierto diseñado para proteger sistemas Linux mientras se implementan parches. Utilizando la tecnología eBPF, Shirudo permite bloquear ataques sin necesidad de reiniciar los servicios afectados.</p></div><div class="section"><h3>💡 Por qué importa</h3><p>La implementación de parches puede ser un proceso lento y complicado, y Shirudo ofrece una solución intermedia que permite a los equipos de seguridad proteger sus sistemas en tiempo real. Esto es crucial en un entorno donde las vulnerabilidades pueden ser explotadas antes de que se aplique una solución permanente.</p></div><div class="section"><h3>🛠️ Cómo podríamos usarlo</h3><p>Shirudo puede ser utilizado para proteger aplicaciones críticas durante la implementación de parches, permitiendo a los operadores aplicar salvaguardias temporales que bloquean ataques mientras mantienen el servicio en funcionamiento. Esto es especialmente útil en entornos de producción donde el tiempo de inactividad debe ser minimizado.</p></div><div class="section"><h3>⚠️ Limitaciones o dudas</h3><p>A pesar de sus ventajas, Shirudo depende de la correcta implementación y verificación de los escudos, lo que puede ser un desafío. Además, como cualquier herramienta de seguridad, no puede garantizar una protección absoluta contra todas las amenazas emergentes.</p></div>
+      <div class="section question">
+        <h3>💬 Pregunta para la comunidad</h3>
+        <p>¿Creen que la dependencia de la correcta implementación de Shirudo podría llevar a una falsa sensación de seguridad en los equipos de TI, y cómo se podría mitigar este riesgo?</p>
+      </div>
+      <div class="card-foot"><a class="source" href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener">🔗 OpenAI Blog</a></div>
+    </article>
+    <article class="card" style="--accent: #4338ca">
+      <div class="card-head">
+        <span class="badge">Research</span>
+        <span class="rank">relevancia 70/100</span>
+      </div>
+      <h2 class="card-title"><span class="num">4.</span> <a href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/" target="_blank" rel="noopener">Un avance en la conjetura de Riemann gracias a la IA</a></h2>
+      <div class="section"><h3>🔍 Qué ha pasado</h3><p>Un matemático, Levent Alpöge, ha utilizado un modelo de IA para generar un posible proof de la conjetura de Riemann, un problema fundamental en matemáticas. Este desarrollo ha generado un gran interés y debate en la comunidad matemática, que aún está evaluando la validez del proof.</p></div><div class="section"><h3>💡 Por qué importa</h3><p>La conjetura de Riemann tiene profundas implicaciones en la teoría de números y la criptografía, por lo que cualquier avance en su comprensión puede tener un impacto significativo en múltiples disciplinas. Además, el uso de IA para abordar problemas matemáticos complejos plantea preguntas sobre el papel de la tecnología en la investigación matemática.</p></div><div class="section"><h3>🛠️ Cómo podríamos usarlo</h3><p>Este enfoque podría facilitar la generación de pruebas matemáticas complejas y su verificación a través de lenguajes como Lean, lo que podría acelerar la investigación en matemáticas. También podría inspirar nuevas metodologías que combinen la intuición humana con el poder de cálculo de la IA.</p></div><div class="section"><h3>⚠️ Limitaciones o dudas</h3><p>A pesar de este avance, la IA todavía no puede formular problemas importantes de manera independiente y su razonamiento interno es opaco, lo que limita su utilidad en la generación de nuevos conocimientos. Además, la validación de las pruebas generadas por IA requiere un considerable esfuerzo humano, lo que podría contrarrestar algunos de los beneficios esperados.</p></div>
+      <div class="section question">
+        <h3>💬 Pregunta para la comunidad</h3>
+        <p>¿Debería la comunidad matemática aceptar resultados generados por IA en problemas fundamentales como la conjetura de Riemann, a pesar de las limitaciones actuales en su capacidad de razonamiento y la necesidad de validación humana?</p>
+      </div>
+      <div class="card-foot"><a class="source" href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/" target="_blank" rel="noopener">🔗 Ars Technica AI</a></div>
+    </article>
+    <article class="card" style="--accent: #eb459e">
+      <div class="card-head">
+        <span class="badge">Robotics</span>
+        <span class="rank">relevancia 70/100</span>
+      </div>
+      <h2 class="card-title"><span class="num">5.</span> <a href="https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/" target="_blank" rel="noopener">Accidente de dron de Amazon provoca investigación de la FAA</a></h2>
+      <div class="section"><h3>🔍 Qué ha pasado</h3><p>Un dron de entrega de Amazon se estrelló contra un garaje en Michigan tras chocar con un cable de fibra óptica. El incidente, que ocurrió después de entregar un paquete, ha llevado a la FAA a abrir una investigación sobre las operaciones de drones de la compañía.</p></div><div class="section"><h3>💡 Por qué importa</h3><p>Este suceso resalta los desafíos de seguridad en la creciente industria de los drones de entrega, especialmente en entornos urbanos. La FAA y el NTSB están evaluando si las tecnologías de evitación de obstáculos de los drones son efectivas y si se están siguiendo los protocolos adecuados.</p></div><div class="section"><h3>🛠️ Cómo podríamos usarlo</h3><p>La investigación podría llevar a mejoras en los sistemas de navegación y seguridad de los drones, lo que beneficiaría a la industria en su conjunto. Además, podría impulsar el desarrollo de regulaciones más estrictas para garantizar la seguridad en el espacio aéreo urbano.</p></div><div class="section"><h3>⚠️ Limitaciones o dudas</h3><p>Las limitaciones actuales incluyen la vulnerabilidad de los drones a obstáculos imprevistos y la necesidad de un marco regulatorio que equilibre la innovación con la seguridad pública. Además, el impacto ambiental y social de la proliferación de drones en áreas residenciales sigue siendo un tema debatido.</p></div>
+      <div class="section question">
+        <h3>💬 Pregunta para la comunidad</h3>
+        <p>¿Deberían las empresas de drones priorizar la innovación tecnológica en la evitación de obstáculos sobre la regulación de sus operaciones, o es más importante establecer un marco regulatorio estricto antes de avanzar en la implementación de estas tecnologías?</p>
+      </div>
+      <div class="card-foot"><a class="source" href="https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/" target="_blank" rel="noopener">🔗 Ars Technica AI</a></div>
+    </article>
+    <article class="card" style="--accent: #f59e0b">
+      <div class="card-head">
+        <span class="badge">Automation</span>
+        <span class="rank">relevancia 70/100</span>
+      </div>
+      <h2 class="card-title"><span class="num">6.</span> <a href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/" target="_blank" rel="noopener">sqlite3_rsync: Nueva herramienta para copiar bases de datos SQLite</a></h2>
+      <div class="section"><h3>🔍 Qué ha pasado</h3><p>Se ha presentado sqlite3_rsync, una herramienta que permite copiar instantáneas de bases de datos SQLite a través de una conexión SSH sin necesidad de crear una copia local completa. Este método, que se asemeja al funcionamiento de rsync, utiliza hashes criptográficos para identificar y transferir solo los datos que han cambiado.</p></div><div class="section"><h3>💡 Por qué importa</h3><p>Esta herramienta es relevante porque resuelve un problema común en entornos con espacio limitado en disco, donde las soluciones tradicionales de respaldo requerían suficiente espacio para duplicar la base de datos. Al permitir la sincronización eficiente de bases de datos, mejora la gestión de datos distribuidos y reduce el uso de ancho de banda.</p></div><div class="section"><h3>🛠️ Cómo podríamos usarlo</h3><p>sqlite3_rsync puede ser útil en situaciones donde se necesite realizar copias de seguridad de bases de datos en servidores remotos o para mantener bases de datos sincronizadas entre diferentes instancias sin la sobrecarga de transferir datos redundantes. También es ideal para entornos de desarrollo donde las bases de datos se actualizan con frecuencia.</p></div><div class="section"><h3>⚠️ Limitaciones o dudas</h3><p>Sin embargo, si las bases de datos de origen y destino son significativamente diferentes, el ancho de banda requerido puede aumentar considerablemente debido al intercambio de hashes. Además, al ser una herramienta relativamente nueva, puede haber aspectos de estabilidad y compatibilidad que aún se deben evaluar.</p></div>
+      <div class="section question">
+        <h3>💬 Pregunta para la comunidad</h3>
+        <p>¿Qué consideraciones de seguridad y estabilidad deberían tenerse en cuenta al implementar sqlite3_rsync en entornos de producción, y cómo podrían afectar estas consideraciones su adopción frente a métodos tradicionales de respaldo?</p>
+      </div>
+      <div class="card-foot"><a class="source" href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/" target="_blank" rel="noopener">🔗 Simon Willison</a></div>
+    </article>
+    <footer>
+      <p class="org">Asociación Nacional Faro, para la Aceleración de la Inteligencia Artificial</p>
+      <p>Generado el 30/11/2026 09:30 · <a href="https://anfaia.org" target="_blank" rel="noopener">anfaia.org</a> · Anfaia Weekly AI</p>
+    </footer>
+  </div>
+</body>
+</html>
